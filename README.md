@@ -2,6 +2,29 @@
 
 [![CI](https://github.com/AdemolaBTheG/ci-cd-uebung-Bello/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AdemolaBTheG/ci-cd-uebung-Bello/actions/workflows/ci.yml)
 
+## Übung 3
+
+Die Konsolenanwendung wird mit einem Multi-Stage-Dockerfile gebaut: Maven mit Temurin JDK 17 führt alle Tests aus und erzeugt das JAR; das Laufzeit-Image enthält Temurin JRE 17 und `/app/app.jar`. Es läuft als Benutzer `10001:10001` und benötigt keinen offenen Port.
+
+```bash
+docker build -t ademolabtheg/ci-cd-uebung:dev .
+bash scripts/verify-container.sh ademolabtheg/ci-cd-uebung:dev
+```
+
+Die CI-Reihenfolge ist **Testmatrix → Sonar Quality Gate → Docker-Build und Smoke-Test → TAR-Artefakt**. Sonar läuft genau einmal für jeden Push auf `main`; Docker wird nur bei Änderungen an seinen Eingaben oder durch einen manuellen CI-Start gebaut. Die Wiederverwendung von `sonar.yml` verhindert eine zweite, parallel ausgelöste Analyse.
+
+Das Artefakt `docker-image-<short-sha>` enthält `image-<short-sha>.tar` und eine SHA-256-Prüfsumme. Nach dem Download muss die ZIP-Datei zuerst entpackt werden:
+
+```bash
+unzip docker-image-<short-sha>.zip
+shasum -a 256 -c image-<short-sha>.tar.sha256
+docker load -i image-<short-sha>.tar
+docker images ademolabtheg/ci-cd-uebung
+bash scripts/verify-container.sh ademolabtheg/ci-cd-uebung:<short-sha> linux/amd64
+```
+
+`<short-sha>` ist durch den tatsächlichen siebenstelligen Commit-Präfix aus dem CI-Lauf zu ersetzen. Das CI-Image ist absichtlich ein einzelnes `linux/amd64`-Image für `docker load`. Auf Apple Silicon wird es mit `--platform linux/amd64` emuliert. Weitere Hinweise: [docs/docker.md](docs/docker.md).
+
 ## Übung 2
 
 - CI: Ubuntu mit Temurin Java 17 und 21 sowie Windows mit Java 21. Windows/Java 17 ist ausgeschlossen, da Java 17 bereits auf Ubuntu und Windows bereits mit Java 21 geprüft wird.
@@ -9,7 +32,7 @@
 - Pro Matrix-Variante werden Surefire-Testberichte (auch bei Fehlern) und JaCoCo-Coverage als GitHub-Actions-Artefakte gespeichert.
 - Coverage: `target/site/jacoco/index.html` und `target/site/jacoco/jacoco.xml`.
 - Behobene Probleme: Palindromprüfung vergleicht String-Inhalte statt Referenzen; Integer-Parsing fängt gezielt `NumberFormatException` ab und behandelt den Fallback direkt.
-- SonarQube Cloud: eigener Workflow für jeden Push auf `main`, ohne Pfadfilter, mit vollständiger Git-Historie und Quality-Gate-Prüfung. Einrichtung: [docs/sonar-setup.md](docs/sonar-setup.md).
+- SonarQube Cloud: Analyse für jeden Push auf `main`, ohne Pfadfilter, mit vollständiger Git-Historie und Quality-Gate-Prüfung. Seit Übung 3 wird `sonar.yml` als wiederverwendbarer Workflow nach der CI-Testmatrix aufgerufen. Einrichtung: [docs/sonar-setup.md](docs/sonar-setup.md).
 - Verifiziert am 22.11.2026: drei erfolgreiche Matrix-Jobs, Sonar-Analyse erfolgreich, Quality Gate bestanden und 57,4% Gesamt-Coverage.
 - Abgabebericht mit Screenshots und Vorher-/Nachher-Nachweisen: [UE02-Bericht-Bello.pdf](output/pdf/UE02-Bericht-Bello.pdf). Der Bericht benennt die Einschränkung des kostenlosen Sonar-Core-Profils beim Nachweis eines zweiten Findings.
 

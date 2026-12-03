@@ -2,16 +2,16 @@ name: CI
 
 on:
   push:
+    # Sonar must still analyze every main commit, including documentation edits.
     branches: [main]
-    paths:
-      - 'src/**'
-      - 'pom.xml'
-      - '.github/workflows/**'
   pull_request:
     branches: [main]
     paths:
       - 'src/**'
       - 'pom.xml'
+      - 'Dockerfile'
+      - '.dockerignore'
+      - 'scripts/**'
       - '.github/workflows/**'
   workflow_dispatch:
 
@@ -19,10 +19,37 @@ permissions:
   contents: read
 
 concurrency:
-  group: ci-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: ci-${{ github.workflow }}-${{ github.event_name == 'pull_request' && github.ref || github.sha }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  changes:
+    name: Detect Docker inputs
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      docker: ${{ steps.filter.outputs.docker }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check paths relevant to the image
+        id: filter
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+        shell: bash
+        run: |
+          # A manual run also supports verifying/downloading an image on demand.
+          if [[ "$EVENT_NAME" != push ]] || ! git cat-file -e "$BEFORE_SHA^{commit}" 2>/dev/null; then
+            echo 'docker=true' >> "$GITHUB_OUTPUT"
+          elif [[ -n "$(git diff --name-only "$BEFORE_SHA" "$GITHUB_SHA" -- src pom.xml Dockerfile .dockerignore scripts .github/workflows)" ]]; then
+            echo 'docker=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'docker=false' >> "$GITHUB_OUTPUT"
+          fi
+
   test:
     name: Test (${{ matrix.os }}, Java ${{ matrix.java }})
     runs-on: ${{ matrix.os }}
@@ -56,6 +83,7 @@ jobs:
           path: target/surefire-reports/
           if-no-files-found: error
           retention-days: 30
+
       - name: Upload JaCoCo coverage
         if: success()
         uses: actions/upload-artifact@v7
@@ -64,3 +92,72 @@ jobs:
           path: target/site/jacoco/
           if-no-files-found: error
           retention-days: 30
+
+  sonar:
+    name: SonarQube Cloud
+    needs: test
+    if: github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/sonar.yml
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+
+  docker:
+    name: Build and export Docker image
+    needs: [changes, test, sonar]
+    if: github.ref == 'refs/heads/main' && needs.changes.outputs.docker == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      DOCKER_BUILD_RECORD_UPLOAD: 'false'
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Derive image tag from the commit
+        id: image
+        shell: bash
+        run: |
+          short_sha="${GITHUB_SHA::7}"
+          echo "short_sha=$short_sha" >> "$GITHUB_OUTPUT"
+          echo "tag=${GITHUB_REPOSITORY_OWNER,,}/ci-cd-uebung:$short_sha" >> "$GITHUB_OUTPUT"
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v4
+      - name: Build and load a single-platform image
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          platforms: linux/amd64
+          load: true
+          push: false
+          tags: ${{ steps.image.outputs.tag }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+      - name: Verify the container's actual output
+        env:
+          IMAGE_TAG: ${{ steps.image.outputs.tag }}
+        run: bash scripts/verify-container.sh "$IMAGE_TAG" linux/amd64
+      - name: Export image and checksum
+        env:
+          IMAGE_TAG: ${{ steps.image.outputs.tag }}
+          SHORT_SHA: ${{ steps.image.outputs.short_sha }}
+        shell: bash
+        run: |
+          docker save --output "image-$SHORT_SHA.tar" "$IMAGE_TAG"
+          sha256sum "image-$SHORT_SHA.tar" > "image-$SHORT_SHA.tar.sha256"
+          {
+            echo '## Docker image verified and exported'
+            echo "Image: \`$IMAGE_TAG\`"
+            echo 'Platform: `linux/amd64`; runtime user: `10001:10001`.'
+            echo "Artifact: \`docker-image-$SHORT_SHA\`"
+            echo "Load: \`docker load -i image-$SHORT_SHA.tar\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload the Docker image archive
+        uses: actions/upload-artifact@v7
+        with:
+          name: docker-image-${{ steps.image.outputs.short_sha }}
+          path: |
+            image-${{ steps.image.outputs.short_sha }}.tar
+            image-${{ steps.image.outputs.short_sha }}.tar.sha256
+          if-no-files-found: error
+          compression-level: 1
+          retention-days: 14
