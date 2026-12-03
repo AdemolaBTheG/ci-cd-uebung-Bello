@@ -1,0 +1,12 @@
+{
+  "commit": "ecd17bc3bf2c502e369e3a68e51eecfbd8035315",
+  "short_sha": "ecd17bc",
+  "run_id": 47210135506,
+  "run_url": "https://github.com/AdemolaBTheG/ci-cd-uebung-Bello/actions/runs/47210135506",
+  "artifact_id": 15777067126,
+  "artifact_url": "https://github.com/AdemolaBTheG/ci-cd-uebung-Bello/actions/runs/47210135506/artifacts/15777067126",
+  "tar_sha256": "059e103a90dc2ba9ac751265d8285ae31139ecaf2c3d552d841292550b1f79f8",
+  "artifact_zip_sha256": "2523f935d7f615d0998b4703f6281506265cdbe3f8a74867840f5de070ccc437",
+  "artifact_size_bytes": 92364074,
+  "tag": "ademolabtheg/ci-cd-uebung:ecd17bc"
+}

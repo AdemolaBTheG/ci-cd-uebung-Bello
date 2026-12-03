@@ -1,0 +1,13 @@
+{
+  "id": "sha256:7079780efd10453558d366d36fa8bc3586e3b79f2e7a5664886daf081cdf97ea",
+  "os": "linux",
+  "architecture": "amd64",
+  "user": "10001:10001",
+  "entrypoint": [
+    "java",
+    "-cp",
+    "/app/app.jar",
+    "com.example.cicd.App"
+  ],
+  "size_bytes": 375101997
+}

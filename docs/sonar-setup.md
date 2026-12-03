@@ -24,8 +24,8 @@ Der Workflow bricht bei fehlender Konfiguration mit einer konkreten Fehlermeldun
 
 ## Aufteilung der Workflows
 
-- `ci.yml`: Pushes und Pull Requests auf `main`, gefiltert auf Quellcode, POM und Workflows; manuell ebenfalls startbar. Drei Matrix-Varianten, jeweils eigene Artefakte. `fail-fast: false` liefert auch bei einem Plattformfehler die Ergebnisse der anderen Varianten.
-- `sonar.yml`: Jeder Push auf `main` und manueller Start, ohne Pfadfilter. Ein separater Build mit Java 21 erzeugt Bytecode und JaCoCo-XML für die Maven-Analyse; `sonar.qualitygate.wait=true` prüft das serverseitige Ergebnis.
+- `ci.yml`: Seit Übung 3 die gemeinsame Pipeline. Jeder Push auf `main` startet die Testmatrix und danach Sonar. Pull Requests sind auf Quellcode, POM, Docker-Eingaben, Skripte und Workflows gefiltert. Ein nachgelagerter Docker-Job baut bei relevanten Änderungen und nur nach erfolgreichen Tests und Quality Gate. Drei Matrix-Varianten liefern weiterhin eigene Test- und Coverage-Artefakte.
+- `sonar.yml`: Seit Übung 3 wiederverwendbar über `workflow_call`; kein eigener Push-Trigger, also keine doppelte Analyse. Die CI ruft ihn für jeden Main-Commit auf. Ein manueller Start bleibt möglich. Ein Build mit Java 21 erzeugt Bytecode und JaCoCo-XML; `sonar.qualitygate.wait=true` prüft das serverseitige Ergebnis.
 
 ## Behandelte Probleme
 

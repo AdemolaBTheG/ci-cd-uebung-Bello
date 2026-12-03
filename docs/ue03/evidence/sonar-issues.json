@@ -1,0 +1,18 @@
+{
+  "issues": [
+    {
+      "rule": "githubactions:S7637",
+      "status": "CLOSED",
+      "resolution": "FIXED",
+      "message": "Use full commit SHA hash for this dependency.",
+      "line": null
+    },
+    {
+      "rule": "githubactions:S7637",
+      "status": "CLOSED",
+      "resolution": "FIXED",
+      "message": "Use full commit SHA hash for this dependency.",
+      "line": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+GET https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15777067126/zip
+Downloaded: docker-image-ecd17bc.zip (92364074 bytes)
+ZIP SHA-256 verified: 2523f935d7f615d0998b4703f6281506265cdbe3f8a74867840f5de070ccc437
+Extracted: image-ecd17bc.tar and checksum
+$ shasum -a 256 -c image-ecd17bc.tar.sha256
+image-ecd17bc.tar: OK
+$ docker load -i /Users/theg/Documents/ChatGPT/cicd/tmp/ue03-artifact/image-ecd17bc.tar
+Loaded image: ademolabtheg/ci-cd-uebung:ecd17bc
+$ docker images ademolabtheg/ci-cd-uebung --format {{.Repository}}:{{.Tag}}  {{.ID}}  {{.Size}}
+ademolabtheg/ci-cd-uebung:ecd17bc  7079780efd10  93.8MB
+ademolabtheg/ci-cd-uebung:dev  bccece1897dc  365MB
+$ bash scripts/verify-container.sh ademolabtheg/ci-cd-uebung:ecd17bc linux/amd64
+Sum(2,3) = 5
+sumUp=10, addAll=10
+isPalindrome('Anna')? true
+safeParseInt('42'): 42
+safeParseInt('x'): 0
+
+Verified: expected output, exit code 0.

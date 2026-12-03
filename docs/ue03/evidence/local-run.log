@@ -1,0 +1,8 @@
+$ bash scripts/verify-container.sh ademolabtheg/ci-cd-uebung:dev
+Sum(2,3) = 5
+sumUp=10, addAll=10
+isPalindrome('Anna')? true
+safeParseInt('42'): 42
+safeParseInt('x'): 0
+
+Verified: expected output, exit code 0.

@@ -1,0 +1,43 @@
+{
+  "run_url": "https://github.com/AdemolaBTheG/ci-cd-uebung-Bello/actions/runs/47210135506",
+  "head_sha": "ecd17bc3bf2c502e369e3a68e51eecfbd8035315",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "name": "Detect Docker inputs",
+      "conclusion": "success",
+      "started_at": "2026-12-03T21:45:59Z",
+      "completed_at": "2026-12-03T21:46:04Z"
+    },
+    {
+      "name": "Test (ubuntu-latest, Java 21)",
+      "conclusion": "success",
+      "started_at": "2026-12-03T21:45:59Z",
+      "completed_at": "2026-12-03T21:46:17Z"
+    },
+    {
+      "name": "Test (windows-latest, Java 21)",
+      "conclusion": "success",
+      "started_at": "2026-12-03T21:45:59Z",
+      "completed_at": "2026-12-03T21:46:29Z"
+    },
+    {
+      "name": "Test (ubuntu-latest, Java 17)",
+      "conclusion": "success",
+      "started_at": "2026-12-03T21:45:59Z",
+      "completed_at": "2026-12-03T21:46:16Z"
+    },
+    {
+      "name": "SonarQube Cloud / Analyze and check Quality Gate",
+      "conclusion": "success",
+      "started_at": "2026-12-03T21:46:33Z",
+      "completed_at": "2026-12-03T21:47:28Z"
+    },
+    {
+      "name": "Build and export Docker image",
+      "conclusion": "success",
+      "started_at": "2026-12-03T21:47:31Z",
+      "completed_at": "2026-12-03T21:48:53Z"
+    }
+  ]
+}

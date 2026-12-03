@@ -4,6 +4,8 @@
 
 ## Übung 3
 
+Verifiziert am 03.12.2026: lokaler Build und Lauf, vollständige Main-Pipeline sowie Download, Prüfsummenprüfung und lokaler Lauf des CI-Images erfolgreich. [PDF-Abgabebericht](output/pdf/UE03-Bericht-Bello.pdf) · [CI-Lauf mit Image-Artefakt](https://github.com/AdemolaBTheG/ci-cd-uebung-Bello/actions/runs/47210135506).
+
 Die Konsolenanwendung wird mit einem Multi-Stage-Dockerfile gebaut: Maven mit Temurin JDK 17 führt alle Tests aus und erzeugt das JAR; das Laufzeit-Image enthält Temurin JRE 17 und `/app/app.jar`. Es läuft als Benutzer `10001:10001` und benötigt keinen offenen Port.
 
 ```bash

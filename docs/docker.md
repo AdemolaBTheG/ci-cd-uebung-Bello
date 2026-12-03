@@ -1,5 +1,15 @@
 # Übung 3: Docker lokal und in GitHub Actions
 
+## Verifizierter Stand vom 03.12.2026
+
+- Lokaler ARM64-Build: 18 Tests bestanden; tatsächliche Ausgabe und Exit-Code 0 geprüft.
+- Main-Commit `ecd17bc3bf2c502e369e3a68e51eecfbd8035315`: Testmatrix, Sonar Quality Gate und Docker-Export erfolgreich.
+- [CI-Lauf](https://github.com/AdemolaBTheG/ci-cd-uebung-Bello/actions/runs/47210135506) mit Artefakt `docker-image-ecd17bc`.
+- Das heruntergeladene ZIP und das TAR wurden per SHA-256 geprüft. Das importierte `linux/amd64`-Image läuft auf dem Mac per Emulation und liefert dieselben fünf Zeilen wie der native ARM64-Build.
+- Der erste Lauf wurde durch zwei Sonar-Findings `githubactions:S7637` angehalten. Nach Fixierung der Docker-Actions auf die vollständigen Commit-SHAs ihrer v4-/v7-Versionen sind beide Findings `CLOSED / FIXED`. Das Gate wurde nicht umgangen.
+
+Der Abgabebericht liegt unter [output/pdf/UE03-Bericht-Bello.pdf](../output/pdf/UE03-Bericht-Bello.pdf). Vollständige Protokolle und Messdaten sind in `docs/ue03/evidence/` abgelegt.
+
 ## Image und Startverhalten
 
 `Dockerfile` verwendet Maven 3.9.11 mit Temurin JDK 17 als Build-Stufe. `mvn -DskipTests=false clean package` führt sämtliche Tests aus. Der behobene Palindromtest aus Übung 2 ist weiterhin aktiv.

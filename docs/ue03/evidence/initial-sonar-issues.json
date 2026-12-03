@@ -1,0 +1,18 @@
+{
+  "issues": [
+    {
+      "rule": "githubactions:S7637",
+      "message": "Use full commit SHA hash for this dependency.",
+      "file": ".github/workflows/ci.yml",
+      "line": 124,
+      "severity": "MAJOR"
+    },
+    {
+      "rule": "githubactions:S7637",
+      "message": "Use full commit SHA hash for this dependency.",
+      "file": ".github/workflows/ci.yml",
+      "line": 126,
+      "severity": "MAJOR"
+    }
+  ]
+}
