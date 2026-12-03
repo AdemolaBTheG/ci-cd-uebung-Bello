@@ -1,0 +1,8 @@
+# Only application build inputs enter the Docker context.
+# This also excludes target/, .git/, local credentials, reports and LaTeX work.
+**
+!Dockerfile
+!.dockerignore
+!pom.xml
+!src/
+!src/**

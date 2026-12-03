@@ -1,9 +1,11 @@
 name: SonarQube Cloud
 
 on:
-  # No path filter: every commit pushed to main must be analyzed.
-  push:
-    branches: [main]
+  # Called once by CI on main, after the matrix; no second push-triggered scan.
+  workflow_call:
+    secrets:
+      SONAR_TOKEN:
+        required: true
   workflow_dispatch:
 
 permissions:
