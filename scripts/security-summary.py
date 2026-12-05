@@ -20,7 +20,7 @@ def summarize(folder):
         rows = findings(path)
         data[path.name] = {'findings': len(rows), 'unique_ids': len({r[0] for r in rows}),
                            'severity': dict(collections.Counter(r[1] for r in rows)),
-                           'log4j': sorted({r[0] for r in rows if r[2] == 'log4j-core'})}
+                           'log4j': sorted({r[0] for r in rows if r[2].split(':')[-1] == 'log4j-core'})}
     for scanner in ('trivy', 'grype'):
         base = folder / f'{scanner}-baseline-report.json'
         demo = folder / f'{scanner}-image-report.json'

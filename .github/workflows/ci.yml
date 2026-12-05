@@ -195,6 +195,7 @@ jobs:
           severity-cutoff: high
           fail-build: false
           only-fixed: false
+          by-cve: true
       - name: Trivy image scan
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
@@ -216,6 +217,9 @@ jobs:
           severity-cutoff: high
           fail-build: false
           only-fixed: false
+          by-cve: true
+      - name: Record Trivy version and database metadata
+        run: trivy --cache-dir "$GITHUB_WORKSPACE/.cache/trivy" --version > security-reports/trivy-version.txt
       - name: Compare baseline and deliberately vulnerable image
         run: |
           python3 scripts/security-summary.py security-reports > security-reports/comparison.json
