@@ -1,0 +1,458 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.08kB done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 1.3s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for docker.io/library/maven:3.9.11-eclipse-temurin-17
+#4 ...
+
+#5 [internal] load metadata for docker.io/library/eclipse-temurin:17-jre-jammy
+#5 DONE 1.6s
+
+#4 [internal] load metadata for docker.io/library/maven:3.9.11-eclipse-temurin-17
+#4 DONE 1.6s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 233B done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 3.92kB 0.0s done
+#7 DONE 0.2s
+
+#8 [runtime 1/4] FROM docker.io/library/eclipse-temurin:17-jre-jammy@sha256:fd8fcfc0a08450cb9989b780d5c2d4e62d10d94bb7a0624e41d5431dc09fbaf9
+#8 resolve docker.io/library/eclipse-temurin:17-jre-jammy@sha256:fd8fcfc0a08450cb9989b780d5c2d4e62d10d94bb7a0624e41d5431dc09fbaf9 0.0s done
+#8 DONE 0.6s
+
+#9 [build 1/6] FROM docker.io/library/maven:3.9.11-eclipse-temurin-17@sha256:e4a7ace3dc0d645ed97f8d9ad0b0d3f0b14fa8d150138f27f116d7105a639b82
+#9 resolve docker.io/library/maven:3.9.11-eclipse-temurin-17@sha256:e4a7ace3dc0d645ed97f8d9ad0b0d3f0b14fa8d150138f27f116d7105a639b82 0.0s done
+#9 DONE 0.8s
+
+#8 [runtime 1/4] FROM docker.io/library/eclipse-temurin:17-jre-jammy@sha256:fd8fcfc0a08450cb9989b780d5c2d4e62d10d94bb7a0624e41d5431dc09fbaf9
+#8 extracting sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028
+#8 extracting sha256:ba082564e6605eeb2e1abc91a762985d2e8afea393433de08e798c1eee36d028 2.3s done
+#8 extracting sha256:ad129bf2ca52600b20cc2e17f1f975681f4ab3627f58500ce91add541bea7be5
+#8 extracting sha256:ad129bf2ca52600b20cc2e17f1f975681f4ab3627f58500ce91add541bea7be5 0.8s done
+#8 extracting sha256:3523dd73a4c5a371c6170c15be5a01180e56e8ca3d13314031920d0cfeea7f8c
+#8 extracting sha256:3523dd73a4c5a371c6170c15be5a01180e56e8ca3d13314031920d0cfeea7f8c 0.8s done
+#8 DONE 4.5s
+
+#9 [build 1/6] FROM docker.io/library/maven:3.9.11-eclipse-temurin-17@sha256:e4a7ace3dc0d645ed97f8d9ad0b0d3f0b14fa8d150138f27f116d7105a639b82
+#9 sha256:8f9d993fddb98e816fed201eed864036a5a3cce8f034dd04c4b1185c2d21fe19 157B / 157B 0.4s done
+#9 sha256:a00511e1babb233063c6294048a49d719991f7806496f97253897c1105377f8f 358B / 358B 0.6s done
+#9 sha256:066840a279bed19a2b7d866b306ab81086efd014dbca8e9a4b00f9577e06e20f 5.24MB / 9.24MB 3.6s
+#9 sha256:00ce8eef72b0087c43f407ab4b87a031f692fb947dcae8ad6774b7ca67ca59c3 850B / 850B 0.6s done
+#9 sha256:a48539624cab4002c7421066e3a4d2e9063cf8a0a261beca2307f41dc3d7c15e 4.19MB / 22.54MB 3.2s
+#9 sha256:02d80376fd82870628b01ae6f01bd27552bc9aa3a4cd5be88515f79fe298a87a 2.28kB / 2.28kB 0.3s done
+#9 sha256:67cf99ea3a756f77f1989a181feed90c517d46369d9430b6d37e86797f650a47 159B / 159B 0.3s done
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 1.05MB / 144.85MB 2.7s
+#9 sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de 0B / 22.96MB 2.6s
+#9 ...
+
+#8 [runtime 1/4] FROM docker.io/library/eclipse-temurin:17-jre-jammy@sha256:fd8fcfc0a08450cb9989b780d5c2d4e62d10d94bb7a0624e41d5431dc09fbaf9
+#8 extracting sha256:3d9d0311661500d0fb3124ef61932d4692f3a1b71ca90ffd04c93b65cc4cb8ac done
+#8 extracting sha256:665d06e9d1c9ad54e7d162522130572c2537c1aa7d2231430e708c37e6d4e8f1 done
+#8 DONE 4.5s
+
+#9 [build 1/6] FROM docker.io/library/maven:3.9.11-eclipse-temurin-17@sha256:e4a7ace3dc0d645ed97f8d9ad0b0d3f0b14fa8d150138f27f116d7105a639b82
+#9 sha256:066840a279bed19a2b7d866b306ab81086efd014dbca8e9a4b00f9577e06e20f 6.29MB / 9.24MB 3.8s
+#9 ...
+
+#10 [runtime 2/4] WORKDIR /app
+#10 DONE 0.4s
+
+#9 [build 1/6] FROM docker.io/library/maven:3.9.11-eclipse-temurin-17@sha256:e4a7ace3dc0d645ed97f8d9ad0b0d3f0b14fa8d150138f27f116d7105a639b82
+#9 sha256:066840a279bed19a2b7d866b306ab81086efd014dbca8e9a4b00f9577e06e20f 7.34MB / 9.24MB 4.7s
+#9 sha256:066840a279bed19a2b7d866b306ab81086efd014dbca8e9a4b00f9577e06e20f 8.39MB / 9.24MB 5.3s
+#9 sha256:066840a279bed19a2b7d866b306ab81086efd014dbca8e9a4b00f9577e06e20f 9.24MB / 9.24MB 5.8s done
+#9 sha256:a48539624cab4002c7421066e3a4d2e9063cf8a0a261beca2307f41dc3d7c15e 6.29MB / 22.54MB 5.6s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 0B / 29.72MB 0.2s
+#9 sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de 1.05MB / 22.96MB 7.7s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 2.10MB / 144.85MB 7.8s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 2.10MB / 29.72MB 3.0s
+#9 sha256:a48539624cab4002c7421066e3a4d2e9063cf8a0a261beca2307f41dc3d7c15e 8.39MB / 22.54MB 9.0s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 4.19MB / 29.72MB 4.1s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 6.29MB / 29.72MB 5.0s
+#9 sha256:a48539624cab4002c7421066e3a4d2e9063cf8a0a261beca2307f41dc3d7c15e 10.49MB / 22.54MB 10.8s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 8.39MB / 29.72MB 6.0s
+#9 sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de 3.15MB / 22.96MB 11.1s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 10.49MB / 29.72MB 7.2s
+#9 sha256:a48539624cab4002c7421066e3a4d2e9063cf8a0a261beca2307f41dc3d7c15e 12.58MB / 22.54MB 13.2s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 5.24MB / 144.85MB 12.9s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 12.58MB / 29.72MB 8.9s
+#9 sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de 5.24MB / 22.96MB 14.9s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 14.68MB / 29.72MB 10.5s
+#9 sha256:a48539624cab4002c7421066e3a4d2e9063cf8a0a261beca2307f41dc3d7c15e 14.68MB / 22.54MB 16.1s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 16.78MB / 29.72MB 11.6s
+#9 sha256:a48539624cab4002c7421066e3a4d2e9063cf8a0a261beca2307f41dc3d7c15e 16.78MB / 22.54MB 18.2s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 18.87MB / 29.72MB 12.8s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 7.34MB / 144.85MB 18.0s
+#9 sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de 7.34MB / 22.96MB 18.2s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 20.97MB / 29.72MB 13.7s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 23.07MB / 29.72MB 15.0s
+#9 sha256:a48539624cab4002c7421066e3a4d2e9063cf8a0a261beca2307f41dc3d7c15e 18.87MB / 22.54MB 21.2s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 25.17MB / 29.72MB 15.9s
+#9 sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de 9.44MB / 22.96MB 21.5s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 27.26MB / 29.72MB 16.8s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 9.44MB / 144.85MB 23.1s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 29.36MB / 29.72MB 18.2s
+#9 sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 29.72MB / 29.72MB 18.6s done
+#9 sha256:a48539624cab4002c7421066e3a4d2e9063cf8a0a261beca2307f41dc3d7c15e 20.97MB / 22.54MB 24.0s
+#9 extracting sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188
+#9 sha256:a48539624cab4002c7421066e3a4d2e9063cf8a0a261beca2307f41dc3d7c15e 22.54MB / 22.54MB 25.1s done
+#9 sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de 11.53MB / 22.96MB 24.6s
+#9 extracting sha256:20043066d3d5c78b45520c5707319835ac7d1f3d7f0dded0138ea0897d6a3188 1.3s done
+#9 sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de 13.63MB / 22.96MB 26.4s
+#9 sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de 15.73MB / 22.96MB 28.1s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 15.73MB / 144.85MB 28.2s
+#9 sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de 17.83MB / 22.96MB 30.3s
+#9 sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de 19.92MB / 22.96MB 32.1s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 20.97MB / 144.85MB 33.3s
+#9 sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de 22.02MB / 22.96MB 33.6s
+#9 sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de 22.96MB / 22.96MB 34.5s done
+#9 extracting sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de
+#9 extracting sha256:077c4ca28173a06771936e7d2dd6254602c0fa1edee45debed984b4b382915de 0.5s done
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 28.31MB / 144.85MB 37.8s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 33.55MB / 144.85MB 42.9s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 36.70MB / 144.85MB 48.0s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 39.85MB / 144.85MB 53.1s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 42.99MB / 144.85MB 58.2s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 47.19MB / 144.85MB 63.3s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 52.43MB / 144.85MB 68.4s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 53.48MB / 144.85MB 73.5s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 55.57MB / 144.85MB 78.6s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 56.62MB / 144.85MB 83.9s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 60.82MB / 144.85MB 89.0s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 68.16MB / 144.85MB 93.8s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 74.45MB / 144.85MB 98.9s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 81.79MB / 144.85MB 103.9s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 89.13MB / 144.85MB 109.1s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 91.23MB / 144.85MB 114.2s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 94.37MB / 144.85MB 119.3s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 97.52MB / 144.85MB 124.4s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 100.66MB / 144.85MB 129.5s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 104.86MB / 144.85MB 134.6s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 112.20MB / 144.85MB 138.9s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 116.39MB / 144.85MB 144.0s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 122.68MB / 144.85MB 149.1s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 130.02MB / 144.85MB 151.5s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 137.36MB / 144.85MB 153.0s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 144.85MB / 144.85MB 154.5s
+#9 sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 144.85MB / 144.85MB 155.5s done
+#9 extracting sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f
+#9 extracting sha256:b88b6ae1b108522b13f2cdc7912b1e5784e2a63268ea6d6d967b4e562b803b6f 1.8s done
+#9 DONE 159.0s
+
+#9 [build 1/6] FROM docker.io/library/maven:3.9.11-eclipse-temurin-17@sha256:e4a7ace3dc0d645ed97f8d9ad0b0d3f0b14fa8d150138f27f116d7105a639b82
+#9 extracting sha256:67cf99ea3a756f77f1989a181feed90c517d46369d9430b6d37e86797f650a47 0.0s done
+#9 extracting sha256:02d80376fd82870628b01ae6f01bd27552bc9aa3a4cd5be88515f79fe298a87a done
+#9 extracting sha256:a48539624cab4002c7421066e3a4d2e9063cf8a0a261beca2307f41dc3d7c15e
+#9 extracting sha256:a48539624cab4002c7421066e3a4d2e9063cf8a0a261beca2307f41dc3d7c15e 0.7s done
+#9 DONE 159.7s
+
+#9 [build 1/6] FROM docker.io/library/maven:3.9.11-eclipse-temurin-17@sha256:e4a7ace3dc0d645ed97f8d9ad0b0d3f0b14fa8d150138f27f116d7105a639b82
+#9 extracting sha256:066840a279bed19a2b7d866b306ab81086efd014dbca8e9a4b00f9577e06e20f 0.1s done
+#9 extracting sha256:00ce8eef72b0087c43f407ab4b87a031f692fb947dcae8ad6774b7ca67ca59c3 done
+#9 DONE 159.8s
+
+#9 [build 1/6] FROM docker.io/library/maven:3.9.11-eclipse-temurin-17@sha256:e4a7ace3dc0d645ed97f8d9ad0b0d3f0b14fa8d150138f27f116d7105a639b82
+#9 extracting sha256:a00511e1babb233063c6294048a49d719991f7806496f97253897c1105377f8f 0.0s done
+#9 extracting sha256:8f9d993fddb98e816fed201eed864036a5a3cce8f034dd04c4b1185c2d21fe19 done
+#9 DONE 159.9s
+
+#11 [build 2/6] WORKDIR /build
+#11 DONE 2.5s
+
+#12 [build 3/6] COPY pom.xml ./
+#12 DONE 0.0s
+
+#13 [build 4/6] RUN --mount=type=cache,target=/root/.m2     mvn --batch-mode --no-transfer-progress -P"baseline" dependency:go-offline
+#13 4.806 [INFO] Scanning for projects...
+#13 11.39 [INFO] 
+#13 11.39 [INFO] ----------------------< com.example:ci-cd-uebung >----------------------
+#13 11.39 [INFO] Building ci-cd-uebung 1.0.0
+#13 11.39 [INFO]   from pom.xml
+#13 11.39 [INFO] --------------------------------[ jar ]---------------------------------
+#13 11.41 [INFO] 
+#13 11.41 [INFO] --- dependency:3.7.0:go-offline (default-cli) @ ci-cd-uebung ---
+#13 118.8 [INFO] Resolved plugin: jetty-servlet-9.4.46.v20220331.jar
+#13 118.8 [INFO] Resolved plugin: aopalliance-1.0.jar
+#13 118.8 [INFO] Resolved plugin: aether-spi-1.0.0.v20140518.jar
+#13 118.8 [INFO] Resolved plugin: asm-tree-9.6.jar
+#13 118.8 [INFO] Resolved plugin: plexus-interpolation-1.26.jar
+#13 118.8 [INFO] Resolved plugin: doxia-module-twiki-1.11.1.jar
+#13 118.8 [INFO] Resolved plugin: org.eclipse.sisu.plexus-0.9.0.M2.jar
+#13 118.8 [INFO] Resolved plugin: velocity-tools-2.0.jar
+#13 118.8 [INFO] Resolved plugin: maven-settings-builder-3.2.5.jar
+#13 118.8 [INFO] Resolved plugin: httpcore-4.4.14.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-ext-gfm-tasklist-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: maven-reporting-api-3.0.jar
+#13 118.8 [INFO] Resolved plugin: commons-lang3-3.12.0.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-ext-admonition-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: maven-artifact-3.2.5.jar
+#13 118.8 [INFO] Resolved plugin: commons-io-2.15.1.jar
+#13 118.8 [INFO] Resolved plugin: maven-core-3.2.5.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-ext-footnotes-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: plexus-compiler-javac-2.15.0.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-ext-gfm-strikethrough-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-ext-enumerated-reference-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: plexus-component-annotations-2.1.1.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-ext-media-tags-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: doxia-module-xhtml-1.11.1.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-util-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-ext-anchorlink-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: asm-9.6.jar
+#13 118.8 [INFO] Resolved plugin: plexus-utils-3.0.24.jar
+#13 118.8 [INFO] Resolved plugin: aether-api-1.0.0.v20140518.jar
+#13 118.8 [INFO] Resolved plugin: autolink-0.6.0.jar
+#13 118.8 [INFO] Resolved plugin: maven-filtering-3.3.1.jar
+#13 118.8 [INFO] Resolved plugin: commons-logging-1.2.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-ext-escaped-character-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: maven-archiver-3.6.2.jar
+#13 118.8 [INFO] Resolved plugin: plexus-java-1.2.0.jar
+#13 118.8 [INFO] Resolved plugin: doxia-skin-model-1.11.1.jar
+#13 118.8 [INFO] Resolved plugin: dom4j-1.1.jar
+#13 118.8 [INFO] Resolved plugin: plexus-compiler-api-2.15.0.jar
+#13 118.8 [INFO] Resolved plugin: plexus-cipher-1.4.jar
+#13 118.8 [INFO] Resolved plugin: commons-io-2.16.1.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: plexus-utils-3.4.2.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-ext-aside-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-ext-wikilink-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-youtrack-converter-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: surefire-booter-3.2.5.jar
+#13 118.8 [INFO] Resolved plugin: org.eclipse.sisu.inject-0.3.5.jar
+#13 118.8 [INFO] Resolved plugin: plexus-io-3.4.2.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-ext-gfm-tables-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: httpclient-4.5.13.jar
+#13 118.8 [INFO] Resolved plugin: flexmark-ext-toc-0.42.14.jar
+#13 118.8 [INFO] Resolved plugin: org.eclipse.sisu.inject-0.9.0.M2.jar
+#13 118.8 [INFO] Resolved plugin: qdox-2.0.3.jar
+#13 118.8 [INFO] Resolved plugin: maven-resolver-util-1.9.18.jar
+#13 118.8 [INFO] Resolved plugin: org.jacoco.agent-0.8.11-runtime.jar
+#13 118.8 [INFO] Resolved plugin: plexus-interpolation-1.27.jar
+#13 118.9 [INFO] Resolved plugin: commons-io-2.11.0.jar
+#13 118.9 [INFO] Resolved plugin: jetty-io-9.4.46.v20220331.jar
+#13 118.9 [INFO] Resolved plugin: cdi-api-1.2.jar
+#13 118.9 [INFO] Resolved plugin: commons-chain-1.1.jar
+#13 118.9 [INFO] Resolved plugin: jetty-http-9.4.46.v20220331.jar
+#13 118.9 [INFO] Resolved plugin: commons-codec-1.16.1.jar
+#13 118.9 [INFO] Resolved plugin: flexmark-html-parser-0.42.14.jar
+#13 118.9 [INFO] Resolved plugin: flexmark-jira-converter-0.42.14.jar
+#13 118.9 [INFO] Resolved plugin: maven-reporting-api-3.1.1.jar
+#13 118.9 [INFO] Resolved plugin: maven-plugin-api-3.2.5.jar
+#13 118.9 [INFO] Resolved plugin: sisu-guice-3.2.3-no_aop.jar
+#13 118.9 [INFO] Resolved plugin: surefire-shared-utils-3.2.5.jar
+#13 118.9 [INFO] Resolved plugin: javax.inject-1.jar
+#13 118.9 [INFO] Resolved plugin: flexmark-ext-attributes-0.42.14.jar
+#13 118.9 [INFO] Resolved plugin: commons-lang3-3.8.1.jar
+#13 118.9 [INFO] Resolved plugin: maven-shared-utils-3.3.4.jar
+#13 118.9 [INFO] Resolved plugin: maven-aether-provider-3.2.5.jar
+#13 118.9 [INFO] Resolved plugin: aether-util-1.0.0.v20140518.jar
+#13 118.9 [INFO] Resolved plugin: javax.servlet-api-3.1.0.jar
+#13 118.9 [INFO] Resolved plugin: jetty-util-ajax-9.4.46.v20220331.jar
+#13 118.9 [INFO] Resolved plugin: jetty-security-9.4.46.v20220331.jar
+#13 118.9 [INFO] Resolved plugin: maven-settings-3.2.5.jar
+#13 118.9 [INFO] Resolved plugin: maven-jar-plugin-3.4.1.jar
+#13 118.9 [INFO] Resolved plugin: maven-surefire-plugin-3.2.5.jar
+#13 118.9 [INFO] Resolved plugin: jsoup-1.10.2.jar
+#13 118.9 [INFO] Resolved plugin: oro-2.0.8.jar
+#13 118.9 [INFO] Resolved plugin: maven-compiler-plugin-3.13.0.jar
+#13 118.9 [INFO] Resolved plugin: jacoco-maven-plugin-0.8.11.jar
+#13 118.9 [INFO] Resolved plugin: surefire-extensions-spi-3.2.5.jar
+#13 118.9 [INFO] Resolved plugin: org.eclipse.sisu.plexus-0.3.5.jar
+#13 118.9 [INFO] Resolved plugin: xz-1.9.jar
+#13 118.9 [INFO] Resolved plugin: aether-impl-1.0.0.v20140518.jar
+#13 118.9 [INFO] Resolved plugin: org.jacoco.core-0.8.11.jar
+#13 118.9 [INFO] Resolved plugin: doxia-core-1.11.1.jar
+#13 118.9 [INFO] Resolved plugin: commons-text-1.3.jar
+#13 118.9 [INFO] Resolved plugin: plexus-utils-4.0.0.jar
+#13 118.9 [INFO] Resolved plugin: flexmark-ext-ins-0.42.14.jar
+#13 118.9 [INFO] Resolved plugin: maven-surefire-common-3.2.5.jar
+#13 118.9 [INFO] Resolved plugin: commons-lang-2.4.jar
+#13 118.9 [INFO] Resolved plugin: slf4j-api-1.7.36.jar
+#13 118.9 [INFO] Resolved plugin: google-collections-1.0.jar
+#13 118.9 [INFO] Resolved plugin: doxia-module-apt-1.11.1.jar
+#13 118.9 [INFO] Resolved plugin: flexmark-ext-gfm-issues-0.42.14.jar
+#13 118.9 [INFO] Resolved plugin: jetty-util-9.4.46.v20220331.jar
+#13 118.9 [INFO] Resolved plugin: maven-model-builder-3.2.5.jar
+#13 118.9 [INFO] Resolved plugin: flexmark-ext-emoji-0.42.14.jar
+#13 118.9 [INFO] Resolved plugin: plexus-archiver-4.2.7.jar
+#13 118.9 [INFO] Resolved plugin: doxia-integration-tools-1.11.1.jar
+#13 118.9 [INFO] Resolved plugin: commons-io-2.6.jar
+#13 118.9 [INFO] Resolved plugin: plexus-compiler-manager-2.15.0.jar
+#13 118.9 [INFO] Resolved plugin: plexus-component-annotations-1.5.5.jar
+#13 118.9 [INFO] Resolved plugin: flexmark-ext-youtube-embedded-0.42.14.jar
+#13 118.9 [INFO] Resolved plugin: maven-repository-metadata-3.2.5.jar
+#13 118.9 [INFO] Resolved plugin: flexmark-formatter-0.42.14.jar
+#13 118.9 [INFO] Resolved plugin: maven-model-3.2.5.jar
+#13 118.9 [INFO] Resolved plugin: flexmark-ext-jekyll-front-matter-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: doxia-decoration-model-1.11.1.jar
+#13 119.0 [INFO] Resolved plugin: flexmark-all-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: maven-shared-incremental-1.1.jar
+#13 119.0 [INFO] Resolved plugin: file-management-3.1.0.jar
+#13 119.0 [INFO] Resolved plugin: commons-compress-1.26.1.jar
+#13 119.0 [INFO] Resolved plugin: plexus-utils-4.0.1.jar
+#13 119.0 [INFO] Resolved plugin: org.jacoco.report-0.8.11.jar
+#13 119.0 [INFO] Resolved plugin: jetty-webapp-9.4.46.v20220331.jar
+#13 119.0 [INFO] Resolved plugin: flexmark-profile-pegdown-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: doxia-module-docbook-simple-1.11.1.jar
+#13 119.0 [INFO] Resolved plugin: plexus-io-3.2.0.jar
+#13 119.0 [INFO] Resolved plugin: xbean-reflect-3.7.jar
+#13 119.0 [INFO] Resolved plugin: maven-reporting-exec-1.6.0.jar
+#13 119.0 [INFO] Resolved plugin: doxia-sink-api-1.11.1.jar
+#13 119.0 [INFO] Resolved plugin: plexus-xml-3.0.0.jar
+#13 119.0 [INFO] Resolved plugin: jetty-xml-9.4.46.v20220331.jar
+#13 119.0 [INFO] Resolved plugin: guava-16.0.1.jar
+#13 119.0 [INFO] Resolved plugin: plexus-velocity-1.2.jar
+#13 119.0 [INFO] Resolved plugin: plexus-interpolation-1.21.jar
+#13 119.0 [INFO] Resolved plugin: plexus-container-default-2.1.0.jar
+#13 119.0 [INFO] Resolved plugin: commons-codec-1.11.jar
+#13 119.0 [INFO] Resolved plugin: flexmark-ext-typographic-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: flexmark-ext-autolink-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: snappy-0.4.jar
+#13 119.0 [INFO] Resolved plugin: flexmark-ext-jekyll-tag-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: flexmark-ext-gitlab-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: doxia-module-xdoc-1.11.1.jar
+#13 119.0 [INFO] Resolved plugin: plexus-build-api-0.0.7.jar
+#13 119.0 [INFO] Resolved plugin: doxia-module-fml-1.11.1.jar
+#13 119.0 [INFO] Resolved plugin: doxia-site-renderer-1.11.1.jar
+#13 119.0 [INFO] Resolved plugin: commons-digester-1.8.jar
+#13 119.0 [INFO] Resolved plugin: jetty-server-9.4.46.v20220331.jar
+#13 119.0 [INFO] Resolved plugin: maven-shared-utils-3.4.2.jar
+#13 119.0 [INFO] Resolved plugin: surefire-logger-api-3.2.5.jar
+#13 119.0 [INFO] Resolved plugin: flexmark-ext-abbreviation-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: commons-beanutils-1.7.0.jar
+#13 119.0 [INFO] Resolved plugin: maven-archiver-3.5.2.jar
+#13 119.0 [INFO] Resolved plugin: commons-lang3-3.14.0.jar
+#13 119.0 [INFO] Resolved plugin: zstd-jni-1.5.5-11.jar
+#13 119.0 [INFO] Resolved plugin: flexmark-ext-definition-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: plexus-classworlds-2.5.2.jar
+#13 119.0 [INFO] Resolved plugin: asm-commons-9.6.jar
+#13 119.0 [INFO] Resolved plugin: doxia-logging-api-1.11.1.jar
+#13 119.0 [INFO] Resolved plugin: doxia-module-confluence-1.11.1.jar
+#13 119.0 [INFO] Resolved plugin: doxia-module-xhtml5-1.11.1.jar
+#13 119.0 [INFO] Resolved plugin: flexmark-ext-tables-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: javax.annotation-api-1.2.jar
+#13 119.0 [INFO] Resolved plugin: maven-clean-plugin-3.2.0.jar
+#13 119.0 [INFO] Resolved plugin: flexmark-ext-macros-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: flexmark-ext-yaml-front-matter-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: plexus-sec-dispatcher-1.3.jar
+#13 119.0 [INFO] Resolved plugin: maven-site-plugin-3.12.1.jar
+#13 119.0 [INFO] Resolved plugin: maven-deploy-plugin-3.1.2.jar
+#13 119.0 [INFO] Resolved plugin: plexus-i18n-1.0-beta-10.jar
+#13 119.0 [INFO] Resolved plugin: flexmark-ext-superscript-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: commons-collections-3.2.2.jar
+#13 119.0 [INFO] Resolved plugin: flexmark-ext-gfm-users-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: maven-common-artifact-filters-3.1.1.jar
+#13 119.0 [INFO] Resolved plugin: doxia-module-markdown-1.11.1.jar
+#13 119.0 [INFO] Resolved plugin: surefire-extensions-api-3.2.5.jar
+#13 119.0 [INFO] Resolved plugin: plexus-archiver-4.9.2.jar
+#13 119.0 [INFO] Resolved plugin: flexmark-ext-xwiki-macros-0.42.14.jar
+#13 119.0 [INFO] Resolved plugin: maven-install-plugin-3.1.2.jar
+#13 119.0 [INFO] Resolved plugin: doxia-sink-api-1.0.jar
+#13 119.0 [INFO] Resolved plugin: commons-compress-1.20.jar
+#13 119.0 [INFO] Resolved plugin: maven-resolver-api-1.9.18.jar
+#13 119.0 [INFO] Resolved plugin: maven-resources-plugin-3.3.1.jar
+#13 119.0 [INFO] Resolved plugin: surefire-api-3.2.5.jar
+#13 119.0 [INFO] Resolved plugin: velocity-1.7.jar
+#13 119.0 [INFO] Resolved plugin: plexus-utils-3.5.1.jar
+#13 119.0 [INFO] Resolved dependency: opentest4j-1.3.0.jar
+#13 119.0 [INFO] Resolved dependency: junit-jupiter-api-5.10.2.jar
+#13 119.0 [INFO] Resolved dependency: junit-jupiter-params-5.10.2.jar
+#13 119.0 [INFO] Resolved dependency: junit-platform-engine-1.10.2.jar
+#13 119.0 [INFO] Resolved dependency: junit-platform-commons-1.10.2.jar
+#13 119.0 [INFO] Resolved dependency: apiguardian-api-1.1.2.jar
+#13 119.0 [INFO] Resolved dependency: junit-jupiter-engine-5.10.2.jar
+#13 119.1 [INFO] ------------------------------------------------------------------------
+#13 119.1 [INFO] BUILD SUCCESS
+#13 119.1 [INFO] ------------------------------------------------------------------------
+#13 119.1 [INFO] Total time:  01:54 min
+#13 119.1 [INFO] Finished at: 2026-12-05T08:58:11Z
+#13 119.1 [INFO] ------------------------------------------------------------------------
+#13 DONE 119.7s
+
+#14 [build 5/6] COPY src ./src
+#14 DONE 0.3s
+
+#15 [build 6/6] RUN --mount=type=cache,target=/root/.m2     mvn --batch-mode --no-transfer-progress -DskipTests=false -P"baseline" clean package     org.apache.maven.plugins:maven-dependency-plugin:3.9.0:copy-dependencies     -DincludeScope=runtime && mkdir -p target/dependency
+#15 11.07 [INFO] Scanning for projects...
+#15 15.73 [INFO] 
+#15 15.73 [INFO] ----------------------< com.example:ci-cd-uebung >----------------------
+#15 15.73 [INFO] Building ci-cd-uebung 1.0.0
+#15 15.74 [INFO]   from pom.xml
+#15 15.74 [INFO] --------------------------------[ jar ]---------------------------------
+#15 18.05 [INFO] 
+#15 18.05 [INFO] --- clean:3.2.0:clean (default-clean) @ ci-cd-uebung ---
+#15 18.37 [INFO] 
+#15 18.37 [INFO] --- jacoco:0.8.11:prepare-agent (default) @ ci-cd-uebung ---
+#15 18.76 [INFO] argLine set to -javaagent:/root/.m2/repository/org/jacoco/org.jacoco.agent/0.8.11/org.jacoco.agent-0.8.11-runtime.jar=destfile=/build/target/jacoco.exec
+#15 18.76 [INFO] 
+#15 18.76 [INFO] --- resources:3.3.1:resources (default-resources) @ ci-cd-uebung ---
+#15 19.01 [INFO] skip non existing resourceDirectory /build/src/main/resources
+#15 19.01 [INFO] 
+#15 19.01 [INFO] --- compiler:3.13.0:compile (default-compile) @ ci-cd-uebung ---
+#15 19.34 [INFO] Recompiling the module because of changed source code.
+#15 19.35 [INFO] Compiling 4 source files with javac [debug target 17] to target/classes
+#15 20.62 [INFO] 
+#15 20.62 [INFO] --- resources:3.3.1:testResources (default-testResources) @ ci-cd-uebung ---
+#15 20.67 [INFO] skip non existing resourceDirectory /build/src/test/resources
+#15 20.67 [INFO] 
+#15 20.67 [INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ci-cd-uebung ---
+#15 20.70 [INFO] Recompiling the module because of changed dependency.
+#15 20.70 [INFO] Compiling 2 source files with javac [debug target 17] to target/test-classes
+#15 21.75 [INFO] 
+#15 21.75 [INFO] --- surefire:3.2.5:test (default-test) @ ci-cd-uebung ---
+#15 23.08 [INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+#15 26.30 [INFO] 
+#15 26.30 [INFO] -------------------------------------------------------
+#15 26.30 [INFO]  T E S T S
+#15 26.30 [INFO] -------------------------------------------------------
+#15 30.67 [INFO] Running com.example.cicd.TextUtilsTest
+#15 31.00 [INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.337 s -- in com.example.cicd.TextUtilsTest
+#15 31.00 [INFO] Running com.example.cicd.CalculatorTest
+#15 31.04 [INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.044 s -- in com.example.cicd.CalculatorTest
+#15 31.09 [INFO] 
+#15 31.10 [INFO] Results:
+#15 31.10 [INFO] 
+#15 31.10 [INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0
+#15 31.10 [INFO] 
+#15 31.10 [INFO] 
+#15 31.10 [INFO] --- jacoco:0.8.11:report (report) @ ci-cd-uebung ---
+#15 31.19 [INFO] Loading execution data file /build/target/jacoco.exec
+#15 31.31 [INFO] Analyzed bundle 'ci-cd-uebung' with 4 classes
+#15 31.60 [INFO] 
+#15 31.60 [INFO] --- jar:3.4.1:jar (default-jar) @ ci-cd-uebung ---
+#15 33.30 [INFO] Building jar: /build/target/ci-cd-uebung-1.0.0.jar
+#15 33.50 [INFO] 
+#15 33.50 [INFO] --- dependency:3.9.0:copy-dependencies (default-cli) @ ci-cd-uebung ---
+#15 54.87 [INFO] ------------------------------------------------------------------------
+#15 54.87 [INFO] BUILD SUCCESS
+#15 54.87 [INFO] ------------------------------------------------------------------------
+#15 54.87 [INFO] Total time:  43.888 s
+#15 54.87 [INFO] Finished at: 2026-12-05T08:59:07Z
+#15 54.87 [INFO] ------------------------------------------------------------------------
+#15 DONE 55.9s
+
+#16 [runtime 3/4] COPY --from=build --chown=10001:10001 /build/target/ci-cd-uebung-1.0.0.jar /app/app.jar
+#16 DONE 0.0s
+
+#17 [runtime 4/4] COPY --from=build --chown=10001:10001 /build/target/dependency/ /app/lib/
+#17 DONE 0.0s
+
+#18 exporting to image
+#18 exporting layers 0.1s done
+#18 exporting manifest sha256:0ff9aacdd473f98092a33fc61b080f289670385a0934f1498b2f51e44661d4e4 done
+#18 exporting config sha256:cce0e22f1995af3e25c03e3e195f4b2f1883fa75fb1fb11d68f5c0eed65d1cd9 0.0s done
+#18 exporting attestation manifest sha256:bbef2dab13a84c1c3d291ad6dfc8c0398656d7116661a87396b5935fb14222ca done
+#18 exporting manifest list sha256:bb425f05fa9766e81d8514e726083543f6c9e146cc706db4d938f55e28e63da2 done
+#18 naming to docker.io/local/app:baseline done
+#18 DONE 0.1s

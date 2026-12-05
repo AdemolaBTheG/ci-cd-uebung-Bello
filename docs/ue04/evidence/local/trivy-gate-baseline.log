@@ -1,0 +1,24 @@
+$ trivy image --scanners vuln --skip-db-update --severity HIGH,CRITICAL --ignore-unfixed --exit-code 1 local/app:baseline
+2026-12-05T10:11:34+01:00	INFO	[vuln] Vulnerability scanning is enabled
+2026-12-05T10:11:34+01:00	INFO	Detected OS	family="ubuntu" version="22.04"
+2026-12-05T10:11:34+01:00	INFO	[ubuntu] Detecting vulnerabilities...	os_version="22.04" pkg_num=143
+2026-12-05T10:11:34+01:00	INFO	Number of language-specific files	num=1
+2026-12-05T10:11:34+01:00	INFO	[jar] Detecting vulnerabilities...
+
+Report Summary
+
+┌───────────────────────────────────┬────────┬─────────────────┐
+│              Target               │  Type  │ Vulnerabilities │
+├───────────────────────────────────┼────────┼─────────────────┤
+│ local/app:baseline (ubuntu 22.04) │ ubuntu │        0        │
+├───────────────────────────────────┼────────┼─────────────────┤
+│ app/app.jar                       │  jar   │        0        │
+└───────────────────────────────────┴────────┴─────────────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+Exit code: 0
+Seconds: 0.253
+UTC: 2026-12-05T09:11:34.112371+00:00

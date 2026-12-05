@@ -1,0 +1,9 @@
+grype-version exit 0 seconds 0.403
+grype-db exit 0 seconds 3.349
+verify-baseline exit 0 seconds 4.154
+grype-baseline exit 0 seconds 12.448
+grype-gate-baseline exit 0 seconds 15.671
+verify-vulnerable exit 0 seconds 1.028
+grype-vulnerable exit 0 seconds 10.947
+grype-gate-vulnerable exit 2 seconds 10.942
+comparison exit 0 seconds 0.127

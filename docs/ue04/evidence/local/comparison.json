@@ -1,0 +1,72 @@
+{
+  "grype-baseline-report.json": {
+    "findings": 237,
+    "unique_ids": 105,
+    "severity": {
+      "MEDIUM": 187,
+      "LOW": 41,
+      "NEGLIGIBLE": 9
+    },
+    "log4j": []
+  },
+  "grype-image-report.json": {
+    "findings": 246,
+    "unique_ids": 114,
+    "severity": {
+      "CRITICAL": 2,
+      "HIGH": 1,
+      "MEDIUM": 193,
+      "LOW": 41,
+      "NEGLIGIBLE": 9
+    },
+    "log4j": [
+      "CVE-2021-44228",
+      "CVE-2021-44832",
+      "CVE-2021-45046",
+      "CVE-2021-45105",
+      "CVE-2025-68161",
+      "CVE-2026-34477",
+      "CVE-2026-34479",
+      "CVE-2026-34480"
+    ]
+  },
+  "trivy-baseline-report.json": {
+    "findings": 155,
+    "unique_ids": 67,
+    "severity": {
+      "MEDIUM": 127,
+      "LOW": 28
+    },
+    "log4j": []
+  },
+  "trivy-image-report.json": {
+    "findings": 164,
+    "unique_ids": 76,
+    "severity": {
+      "MEDIUM": 133,
+      "LOW": 28,
+      "CRITICAL": 2,
+      "HIGH": 1
+    },
+    "log4j": [
+      "CVE-2021-44228",
+      "CVE-2021-44832",
+      "CVE-2021-45046",
+      "CVE-2021-45105",
+      "CVE-2025-68161",
+      "CVE-2026-34477",
+      "CVE-2026-34479",
+      "CVE-2026-34480"
+    ]
+  },
+  "trivy-additional-high-critical": [
+    "CVE-2021-44228",
+    "CVE-2021-45046",
+    "CVE-2021-45105"
+  ],
+  "grype-additional-high-critical": [
+    "CVE-2021-44228",
+    "CVE-2021-45046",
+    "CVE-2021-45105"
+  ]
+}

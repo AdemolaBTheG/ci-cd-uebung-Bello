@@ -1,0 +1,16 @@
+$ trivy --version
+Version: 0.77.0
+Vulnerability DB:
+  Version: 2
+  UpdatedAt: 2026-12-05 07:03:35.145195347 +0000 UTC
+  NextUpdate: 2026-12-06 07:03:35.145194976 +0000 UTC
+  DownloadedAt: 2026-12-05 08:55:18.113131 +0000 UTC
+Java DB:
+  Version: 1
+  UpdatedAt: 2026-12-05 00:59:54.688808025 +0000 UTC
+  NextUpdate: 2026-12-08 00:59:54.688807544 +0000 UTC
+  DownloadedAt: 2026-12-05 09:06:51.463955 +0000 UTC
+
+Exit code: 0
+Seconds: 0.405
+UTC: 2026-12-05T09:11:25.943978+00:00

@@ -1,0 +1,5 @@
+$ grype docker:local/app:baseline --by-cve -o json --file docs/ue04/evidence/local/grype-baseline-report.json
+
+Exit code: 0
+Seconds: 12.448
+UTC: 2026-12-05T09:16:47.601177+00:00

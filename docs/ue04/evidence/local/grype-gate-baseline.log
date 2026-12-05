@@ -1,0 +1,87 @@
+$ grype docker:local/app:baseline --by-cve --fail-on high --only-fixed
+NAME                 INSTALLED                FIXED IN                 TYPE  VULNERABILITY    SEVERITY  EPSS         RISK   
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112314  Medium    1.4% (73rd)  0.7    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112314  Medium    1.4% (73rd)  0.7    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112314  Medium    1.4% (73rd)  0.7    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112314  Medium    1.4% (73rd)  0.7    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-119079  Medium    1.3% (70th)  0.6    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-119079  Medium    1.3% (70th)  0.6    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-119079  Medium    1.3% (70th)  0.6    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-119079  Medium    1.3% (70th)  0.6    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112320  Medium    1.3% (70th)  0.6    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112321  Medium    1.3% (70th)  0.6    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112320  Medium    1.3% (70th)  0.6    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112321  Medium    1.3% (70th)  0.6    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112320  Medium    1.3% (70th)  0.6    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112321  Medium    1.3% (70th)  0.6    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112320  Medium    1.3% (70th)  0.6    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112321  Medium    1.3% (70th)  0.6    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112322  Medium    1.1% (67th)  0.6    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112323  Medium    1.1% (67th)  0.6    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112322  Medium    1.1% (67th)  0.6    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112323  Medium    1.1% (67th)  0.6    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112322  Medium    1.1% (67th)  0.6    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112323  Medium    1.1% (67th)  0.6    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112322  Medium    1.1% (67th)  0.6    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112323  Medium    1.1% (67th)  0.6    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112315  Medium    1.1% (67th)  0.6    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112315  Medium    1.1% (67th)  0.6    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112315  Medium    1.1% (67th)  0.6    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112315  Medium    1.1% (67th)  0.6    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112319  Medium    1.1% (67th)  0.6    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112319  Medium    1.1% (67th)  0.6    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112319  Medium    1.1% (67th)  0.6    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112319  Medium    1.1% (67th)  0.6    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112317  Medium    1.0% (64th)  0.5    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112317  Medium    1.0% (64th)  0.5    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112317  Medium    1.0% (64th)  0.5    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112317  Medium    1.0% (64th)  0.5    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112316  Medium    1.0% (64th)  0.5    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112318  Medium    1.0% (64th)  0.5    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112316  Medium    1.0% (64th)  0.5    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112318  Medium    1.0% (64th)  0.5    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112316  Medium    1.0% (64th)  0.5    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112318  Medium    1.0% (64th)  0.5    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112316  Medium    1.0% (64th)  0.5    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-112318  Medium    1.0% (64th)  0.5    
+libexpat1            2.4.7-1ubuntu0.10        2.4.7-1ubuntu0.11        deb   CVE-2026-137992  Medium    0.6% (50th)  0.3    
+libsasl2-2           2.1.27+dfsg2-3ubuntu1.2  2.1.27+dfsg2-3ubuntu1.4  deb   CVE-2026-132138  Medium    0.6% (48th)  0.3    
+libsasl2-modules-db  2.1.27+dfsg2-3ubuntu1.2  2.1.27+dfsg2-3ubuntu1.4  deb   CVE-2026-132138  Medium    0.6% (48th)  0.3    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-107778  Medium    0.4% (39th)  0.2    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-107778  Medium    0.4% (39th)  0.2    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-107778  Medium    0.4% (39th)  0.2    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-107778  Medium    0.4% (39th)  0.2    
+libssl3              3.0.2-0ubuntu1.30        3.0.2-0ubuntu1.31        deb   CVE-2026-107496  Medium    0.4% (36th)  0.2    
+openssl              3.0.2-0ubuntu1.30        3.0.2-0ubuntu1.31        deb   CVE-2026-107496  Medium    0.4% (36th)  0.2    
+libsasl2-2           2.1.27+dfsg2-3ubuntu1.2  2.1.27+dfsg2-3ubuntu1.3  deb   CVE-2026-107161  Medium    0.4% (33rd)  0.2    
+libsasl2-modules-db  2.1.27+dfsg2-3ubuntu1.2  2.1.27+dfsg2-3ubuntu1.3  deb   CVE-2026-107161  Medium    0.4% (33rd)  0.2    
+libssl3              3.0.2-0ubuntu1.30        3.0.2-0ubuntu1.31        deb   CVE-2026-121482  Medium    0.3% (29th)  0.2    
+openssl              3.0.2-0ubuntu1.30        3.0.2-0ubuntu1.31        deb   CVE-2026-121482  Medium    0.3% (29th)  0.2    
+libssl3              3.0.2-0ubuntu1.30        3.0.2-0ubuntu1.31        deb   CVE-2026-84786   Medium    0.3% (28th)  0.2    
+openssl              3.0.2-0ubuntu1.30        3.0.2-0ubuntu1.31        deb   CVE-2026-84786   Medium    0.3% (28th)  0.2    
+libssl3              3.0.2-0ubuntu1.30        3.0.2-0ubuntu1.31        deb   CVE-2026-107493  Medium    0.2% (4th)   < 0.1  
+openssl              3.0.2-0ubuntu1.30        3.0.2-0ubuntu1.31        deb   CVE-2026-107493  Medium    0.2% (4th)   < 0.1  
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-107364  Medium    N/A          N/A    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-107884  Medium    N/A          N/A    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-118380  Medium    N/A          N/A    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-71199   Medium    N/A          N/A    
+libgssapi-krb5-2     1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-71200   Medium    N/A          N/A    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-107364  Medium    N/A          N/A    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-107884  Medium    N/A          N/A    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-118380  Medium    N/A          N/A    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-71199   Medium    N/A          N/A    
+libk5crypto3         1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-71200   Medium    N/A          N/A    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-107364  Medium    N/A          N/A    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-107884  Medium    N/A          N/A    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-118380  Medium    N/A          N/A    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-71199   Medium    N/A          N/A    
+libkrb5-3            1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-71200   Medium    N/A          N/A    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-107364  Medium    N/A          N/A    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-107884  Medium    N/A          N/A    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-118380  Medium    N/A          N/A    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-71199   Medium    N/A          N/A    
+libkrb5support0      1.19.2-2ubuntu0.10       1.19.2-2ubuntu0.12       deb   CVE-2026-71200   Medium    N/A          N/A
+
+Exit code: 0
+Seconds: 15.671
+UTC: 2026-12-05T09:17:00.050220+00:00

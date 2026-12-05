@@ -1,0 +1,182 @@
+[
+  {
+    "id": 15925985660,
+    "node_id": "MDg6QXJ0aWZhY3QxNTkyNTk4NTY2MA==",
+    "name": "jacoco-windows-latest-java-21",
+    "size_in_bytes": 49492,
+    "url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925985660",
+    "archive_download_url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925985660/zip",
+    "expired": false,
+    "digest": "sha256:19e9406483af11691621cc7913807ceaad9325b0765b97306efce0ac860ff455",
+    "created_at": "2026-12-05T09:12:25Z",
+    "updated_at": "2026-12-05T09:12:25Z",
+    "expires_at": "2027-01-04T09:12:23Z",
+    "workflow_run": {
+      "id": 47502973934,
+      "repository_id": 1432179717,
+      "head_repository_id": 1432179717,
+      "head_branch": "main",
+      "head_sha": "06c41d98435e6fb9a5f06400ff741a903a82f732"
+    }
+  },
+  {
+    "id": 15925960258,
+    "node_id": "MDg6QXJ0aWZhY3QxNTkyNTk2MDI1OA==",
+    "name": "jacoco-ubuntu-latest-java-21",
+    "size_in_bytes": 49445,
+    "url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925960258",
+    "archive_download_url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925960258/zip",
+    "expired": false,
+    "digest": "sha256:83e6557232a808045791d3f637a5ea7ce18c4a61f150cfa87e1c08ec1073d4d3",
+    "created_at": "2026-12-05T09:12:14Z",
+    "updated_at": "2026-12-05T09:12:14Z",
+    "expires_at": "2027-01-04T09:12:13Z",
+    "workflow_run": {
+      "id": 47502973934,
+      "repository_id": 1432179717,
+      "head_repository_id": 1432179717,
+      "head_branch": "main",
+      "head_sha": "06c41d98435e6fb9a5f06400ff741a903a82f732"
+    }
+  },
+  {
+    "id": 15925910808,
+    "node_id": "MDg6QXJ0aWZhY3QxNTkyNTkxMDgwOA==",
+    "name": "surefire-ubuntu-latest-java-21",
+    "size_in_bytes": 3862,
+    "url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925910808",
+    "archive_download_url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925910808/zip",
+    "expired": false,
+    "digest": "sha256:abbf9b72e078ed892c22dfd10a92aa37b14303eee897d897d2518f8f6884d1d5",
+    "created_at": "2026-12-05T09:12:13Z",
+    "updated_at": "2026-12-05T09:12:13Z",
+    "expires_at": "2027-01-04T09:12:12Z",
+    "workflow_run": {
+      "id": 47502973934,
+      "repository_id": 1432179717,
+      "head_repository_id": 1432179717,
+      "head_branch": "main",
+      "head_sha": "06c41d98435e6fb9a5f06400ff741a903a82f732"
+    }
+  },
+  {
+    "id": 15925802393,
+    "node_id": "MDg6QXJ0aWZhY3QxNTkyNTgwMjM5Mw==",
+    "name": "security-reports-06c41d9",
+    "size_in_bytes": 403174,
+    "url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925802393",
+    "archive_download_url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925802393/zip",
+    "expired": false,
+    "digest": "sha256:4b73b75394da12fb6f2b43692ddad9ac7b0887ff62777af2b67f15d0058a17c9",
+    "created_at": "2026-12-05T09:18:38Z",
+    "updated_at": "2026-12-05T09:18:38Z",
+    "expires_at": "2027-01-04T09:18:37Z",
+    "workflow_run": {
+      "id": 47502973934,
+      "repository_id": 1432179717,
+      "head_repository_id": 1432179717,
+      "head_branch": "main",
+      "head_sha": "06c41d98435e6fb9a5f06400ff741a903a82f732"
+    }
+  },
+  {
+    "id": 15925746490,
+    "node_id": "MDg6QXJ0aWZhY3QxNTkyNTc0NjQ5MA==",
+    "name": "surefire-windows-latest-java-21",
+    "size_in_bytes": 5990,
+    "url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925746490",
+    "archive_download_url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925746490/zip",
+    "expired": false,
+    "digest": "sha256:f6051ff2b024af9d2bcf703dc6bdf6d98d1ea5a0062ea3ee5b4894184a3317d9",
+    "created_at": "2026-12-05T09:12:23Z",
+    "updated_at": "2026-12-05T09:12:23Z",
+    "expires_at": "2027-01-04T09:12:22Z",
+    "workflow_run": {
+      "id": 47502973934,
+      "repository_id": 1432179717,
+      "head_repository_id": 1432179717,
+      "head_branch": "main",
+      "head_sha": "06c41d98435e6fb9a5f06400ff741a903a82f732"
+    }
+  },
+  {
+    "id": 15925746450,
+    "node_id": "MDg6QXJ0aWZhY3QxNTkyNTc0NjQ1MA==",
+    "name": "surefire-ubuntu-latest-java-17",
+    "size_in_bytes": 3856,
+    "url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925746450",
+    "archive_download_url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925746450/zip",
+    "expired": false,
+    "digest": "sha256:9d0f67d6a27256cca3d7e952d1220dd2ed71f0ad3148033725e98efc6c2a941b",
+    "created_at": "2026-12-05T09:12:07Z",
+    "updated_at": "2026-12-05T09:12:07Z",
+    "expires_at": "2027-01-04T09:12:06Z",
+    "workflow_run": {
+      "id": 47502973934,
+      "repository_id": 1432179717,
+      "head_repository_id": 1432179717,
+      "head_branch": "main",
+      "head_sha": "06c41d98435e6fb9a5f06400ff741a903a82f732"
+    }
+  },
+  {
+    "id": 15925637602,
+    "node_id": "MDg6QXJ0aWZhY3QxNTkyNTYzNzYwMg==",
+    "name": "docker-image-06c41d9",
+    "size_in_bytes": 94197009,
+    "url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925637602",
+    "archive_download_url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925637602/zip",
+    "expired": false,
+    "digest": "sha256:1e8f298f34ef107e7171c3df7e67e8b6acd786fa002b4b6655f70f59a25a46d8",
+    "created_at": "2026-12-05T09:16:48Z",
+    "updated_at": "2026-12-05T09:16:48Z",
+    "expires_at": "2026-12-19T09:16:45Z",
+    "workflow_run": {
+      "id": 47502973934,
+      "repository_id": 1432179717,
+      "head_repository_id": 1432179717,
+      "head_branch": "main",
+      "head_sha": "06c41d98435e6fb9a5f06400ff741a903a82f732"
+    }
+  },
+  {
+    "id": 15925019555,
+    "node_id": "MDg6QXJ0aWZhY3QxNTkyNTAxOTU1NQ==",
+    "name": "sonar-analysis",
+    "size_in_bytes": 5797,
+    "url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925019555",
+    "archive_download_url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925019555/zip",
+    "expired": false,
+    "digest": "sha256:391d4db0e33a04bee562f68db1778ecde3d537078289b5924f9a9d086996035e",
+    "created_at": "2026-12-05T09:15:43Z",
+    "updated_at": "2026-12-05T09:15:43Z",
+    "expires_at": "2027-01-04T09:15:43Z",
+    "workflow_run": {
+      "id": 47502973934,
+      "repository_id": 1432179717,
+      "head_repository_id": 1432179717,
+      "head_branch": "main",
+      "head_sha": "06c41d98435e6fb9a5f06400ff741a903a82f732"
+    }
+  },
+  {
+    "id": 15925018999,
+    "node_id": "MDg6QXJ0aWZhY3QxNTkyNTAxODk5OQ==",
+    "name": "jacoco-ubuntu-latest-java-17",
+    "size_in_bytes": 49434,
+    "url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925018999",
+    "archive_download_url": "https://api.github.com/repos/AdemolaBTheG/ci-cd-uebung-Bello/actions/artifacts/15925018999/zip",
+    "expired": false,
+    "digest": "sha256:42c0747146b52f734de7dd810ce86036a91146ccd36951fccdeff07e4ca2865d",
+    "created_at": "2026-12-05T09:12:08Z",
+    "updated_at": "2026-12-05T09:12:08Z",
+    "expires_at": "2027-01-04T09:12:07Z",
+    "workflow_run": {
+      "id": 47502973934,
+      "repository_id": 1432179717,
+      "head_repository_id": 1432179717,
+      "head_branch": "main",
+      "head_sha": "06c41d98435e6fb9a5f06400ff741a903a82f732"
+    }
+  }
+]

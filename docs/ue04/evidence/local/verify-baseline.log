@@ -1,0 +1,12 @@
+$ bash scripts/verify-container.sh local/app:baseline linux/amd64
+Sum(2,3) = 5
+sumUp=10, addAll=10
+isPalindrome('Anna')? true
+safeParseInt('42'): 42
+safeParseInt('x'): 0
+
+Verified: expected output, exit code 0.
+
+Exit code: 0
+Seconds: 4.154
+UTC: 2026-12-05T09:16:43.445913+00:00

@@ -1,0 +1,10 @@
+$ grype db status
+Path:      /Users/theg/Library/Caches/grype/db/6/vulnerability.db
+Schema:    v6.1.10
+Built:     2026-12-05T06:20:24Z
+From:      https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-05T00:21:50Z_1796451624.tar.zst?checksum=sha256%3A78c1b988c512d760d6145213c05c28da0d95dca1c90db157dba3991354b56ea8
+Status:    valid
+
+Exit code: 0
+Seconds: 3.349
+UTC: 2026-12-05T09:16:40.095743+00:00

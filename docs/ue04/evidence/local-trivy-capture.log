@@ -1,0 +1,8 @@
+trivy-version exit 0 seconds 0.405
+verify-baseline exit 0 seconds 3.81
+trivy-baseline exit 0 seconds 3.95
+trivy-gate-baseline exit 0 seconds 0.253
+verify-vulnerable exit 0 seconds 0.88
+trivy-vulnerable exit 0 seconds 1.954
+trivy-gate-vulnerable exit 1 seconds 0.144
+comparison exit 0 seconds 0.072

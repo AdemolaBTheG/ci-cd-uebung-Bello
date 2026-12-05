@@ -1,0 +1,5 @@
+$ grype docker:local/app:vulnerable --by-cve -o json --file docs/ue04/evidence/local/grype-image-report.json
+
+Exit code: 0
+Seconds: 10.947
+UTC: 2026-12-05T09:17:16.751386+00:00

@@ -1,0 +1,235 @@
+[
+  {
+    "name": "trivy-version",
+    "command": [
+      "trivy",
+      "--version"
+    ],
+    "exit_code": 0,
+    "seconds": 0.405,
+    "utc": "2026-12-05T09:11:25.943978+00:00"
+  },
+  {
+    "name": "verify-baseline",
+    "command": [
+      "bash",
+      "scripts/verify-container.sh",
+      "local/app:baseline",
+      "linux/amd64"
+    ],
+    "exit_code": 0,
+    "seconds": 3.81,
+    "utc": "2026-12-05T09:11:26.350141+00:00"
+  },
+  {
+    "name": "trivy-baseline",
+    "command": [
+      "trivy",
+      "image",
+      "--scanners",
+      "vuln",
+      "--skip-db-update",
+      "--format",
+      "json",
+      "--output",
+      "docs/ue04/evidence/local/trivy-baseline-report.json",
+      "local/app:baseline"
+    ],
+    "exit_code": 0,
+    "seconds": 3.95,
+    "utc": "2026-12-05T09:11:30.161273+00:00"
+  },
+  {
+    "name": "trivy-gate-baseline",
+    "command": [
+      "trivy",
+      "image",
+      "--scanners",
+      "vuln",
+      "--skip-db-update",
+      "--severity",
+      "HIGH,CRITICAL",
+      "--ignore-unfixed",
+      "--exit-code",
+      "1",
+      "local/app:baseline"
+    ],
+    "exit_code": 0,
+    "seconds": 0.253,
+    "utc": "2026-12-05T09:11:34.112371+00:00"
+  },
+  {
+    "name": "verify-vulnerable",
+    "command": [
+      "bash",
+      "scripts/verify-container.sh",
+      "local/app:vulnerable",
+      "linux/amd64"
+    ],
+    "exit_code": 0,
+    "seconds": 0.88,
+    "utc": "2026-12-05T09:11:34.365878+00:00"
+  },
+  {
+    "name": "trivy-vulnerable",
+    "command": [
+      "trivy",
+      "image",
+      "--scanners",
+      "vuln",
+      "--skip-db-update",
+      "--format",
+      "json",
+      "--output",
+      "docs/ue04/evidence/local/trivy-image-report.json",
+      "local/app:vulnerable"
+    ],
+    "exit_code": 0,
+    "seconds": 1.954,
+    "utc": "2026-12-05T09:11:35.246760+00:00"
+  },
+  {
+    "name": "trivy-gate-vulnerable",
+    "command": [
+      "trivy",
+      "image",
+      "--scanners",
+      "vuln",
+      "--skip-db-update",
+      "--severity",
+      "HIGH,CRITICAL",
+      "--ignore-unfixed",
+      "--exit-code",
+      "1",
+      "local/app:vulnerable"
+    ],
+    "exit_code": 1,
+    "seconds": 0.144,
+    "utc": "2026-12-05T09:11:37.201557+00:00"
+  },
+  {
+    "name": "comparison",
+    "command": [
+      "python3",
+      "scripts/security-summary.py",
+      "docs/ue04/evidence/local"
+    ],
+    "exit_code": 0,
+    "seconds": 0.072,
+    "utc": "2026-12-05T09:11:37.346349+00:00"
+  },
+  {
+    "name": "grype-version",
+    "command": [
+      "grype",
+      "version"
+    ],
+    "exit_code": 0,
+    "seconds": 0.403,
+    "utc": "2026-12-05T09:16:39.692004+00:00"
+  },
+  {
+    "name": "grype-db",
+    "command": [
+      "grype",
+      "db",
+      "status"
+    ],
+    "exit_code": 0,
+    "seconds": 3.349,
+    "utc": "2026-12-05T09:16:40.095743+00:00"
+  },
+  {
+    "name": "verify-baseline",
+    "command": [
+      "bash",
+      "scripts/verify-container.sh",
+      "local/app:baseline",
+      "linux/amd64"
+    ],
+    "exit_code": 0,
+    "seconds": 4.154,
+    "utc": "2026-12-05T09:16:43.445913+00:00"
+  },
+  {
+    "name": "grype-baseline",
+    "command": [
+      "grype",
+      "docker:local/app:baseline",
+      "--by-cve",
+      "-o",
+      "json",
+      "--file",
+      "docs/ue04/evidence/local/grype-baseline-report.json"
+    ],
+    "exit_code": 0,
+    "seconds": 12.448,
+    "utc": "2026-12-05T09:16:47.601177+00:00"
+  },
+  {
+    "name": "grype-gate-baseline",
+    "command": [
+      "grype",
+      "docker:local/app:baseline",
+      "--by-cve",
+      "--fail-on",
+      "high",
+      "--only-fixed"
+    ],
+    "exit_code": 0,
+    "seconds": 15.671,
+    "utc": "2026-12-05T09:17:00.050220+00:00"
+  },
+  {
+    "name": "verify-vulnerable",
+    "command": [
+      "bash",
+      "scripts/verify-container.sh",
+      "local/app:vulnerable",
+      "linux/amd64"
+    ],
+    "exit_code": 0,
+    "seconds": 1.028,
+    "utc": "2026-12-05T09:17:15.722659+00:00"
+  },
+  {
+    "name": "grype-vulnerable",
+    "command": [
+      "grype",
+      "docker:local/app:vulnerable",
+      "--by-cve",
+      "-o",
+      "json",
+      "--file",
+      "docs/ue04/evidence/local/grype-image-report.json"
+    ],
+    "exit_code": 0,
+    "seconds": 10.947,
+    "utc": "2026-12-05T09:17:16.751386+00:00"
+  },
+  {
+    "name": "grype-gate-vulnerable",
+    "command": [
+      "grype",
+      "docker:local/app:vulnerable",
+      "--by-cve",
+      "--fail-on",
+      "high",
+      "--only-fixed"
+    ],
+    "exit_code": 2,
+    "seconds": 10.942,
+    "utc": "2026-12-05T09:17:27.701007+00:00"
+  },
+  {
+    "name": "comparison",
+    "command": [
+      "python3",
+      "scripts/security-summary.py",
+      "docs/ue04/evidence/local"
+    ],
+    "exit_code": 0,
+    "seconds": 0.127,
+    "utc": "2026-12-05T09:17:38.644627+00:00"
+  }
+]
