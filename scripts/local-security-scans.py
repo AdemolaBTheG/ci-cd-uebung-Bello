@@ -39,11 +39,11 @@ for variant, label in [('baseline', 'baseline'), ('vulnerable', 'image')]:
     image = 'local/app:' + variant
     run('verify-' + variant, ['bash', 'scripts/verify-container.sh', image, 'linux/amd64'])
     if SCANNER in ('both', 'trivy'):
-        run('trivy-' + variant, ['trivy', 'image', '--scanners', 'vuln', '--skip-db-update', '--skip-java-db-update', '--offline-scan', '--format', 'json', '--output', str(OUT / f'trivy-{label}-report.json'), image])
+        run('trivy-' + variant, ['trivy', 'image', '--scanners', 'vuln', '--skip-db-update', '--format', 'json', '--output', str(OUT / f'trivy-{label}-report.json'), image])
     if SCANNER in ('both', 'grype'):
         run('grype-' + variant, ['grype', 'docker:' + image, '--by-cve', '-o', 'json', '--file', str(OUT / f'grype-{label}-report.json')])
     if SCANNER in ('both', 'trivy'):
-        run('trivy-gate-' + variant, ['trivy', 'image', '--scanners', 'vuln', '--skip-db-update', '--skip-java-db-update', '--offline-scan', '--severity', 'HIGH,CRITICAL', '--ignore-unfixed', '--exit-code', '1', image], expected=None)
+        run('trivy-gate-' + variant, ['trivy', 'image', '--scanners', 'vuln', '--skip-db-update', '--severity', 'HIGH,CRITICAL', '--ignore-unfixed', '--exit-code', '1', image], expected=None)
     if SCANNER in ('both', 'grype'):
         run('grype-gate-' + variant, ['grype', 'docker:' + image, '--by-cve', '--fail-on', 'high', '--only-fixed'], expected=None)
 run('comparison', ['python3', 'scripts/security-summary.py', str(OUT)])
