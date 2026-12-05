@@ -102,11 +102,11 @@ jobs:
       SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
   docker:
-    name: Build and export Docker image
+    name: Build, verify and scan Docker images
     needs: [changes, test, sonar]
-    if: github.ref == 'refs/heads/main' && needs.changes.outputs.docker == 'true'
+    if: always() && needs.test.result == 'success' && (needs.sonar.result == 'success' || needs.sonar.result == 'skipped') && needs.changes.outputs.docker == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     env:
       DOCKER_BUILD_RECORD_UPLOAD: 'false'
     steps:
@@ -161,3 +161,74 @@ jobs:
           if-no-files-found: error
           compression-level: 1
           retention-days: 14
+
+      - name: Build comparison baseline without Log4j
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7
+        with:
+          context: .
+          platforms: linux/amd64
+          load: true
+          push: false
+          tags: local/app:baseline
+          build-args: MAVEN_PROFILE=baseline
+          cache-from: type=gha
+      - name: Create security report directory
+        run: mkdir -p security-reports
+      - name: Trivy baseline scan
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          version: v0.77.0
+          image-ref: local/app:baseline
+          scanners: vuln
+          format: json
+          output: security-reports/trivy-baseline-report.json
+          severity: UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL
+          exit-code: '0'
+          ignore-unfixed: false
+      - name: Grype baseline scan
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
+        with:
+          grype-version: v0.122.1
+          image: local/app:baseline
+          output-format: json
+          output-file: security-reports/grype-baseline-report.json
+          severity-cutoff: high
+          fail-build: false
+          only-fixed: false
+          by-cve: true
+      - name: Trivy image scan
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          version: v0.77.0
+          image-ref: ${{ steps.image.outputs.tag }}
+          scanners: vuln
+          format: json
+          output: security-reports/trivy-image-report.json
+          severity: UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL
+          exit-code: '0'
+          ignore-unfixed: false
+      - name: Grype image scan
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
+        with:
+          grype-version: v0.122.1
+          image: ${{ steps.image.outputs.tag }}
+          output-format: json
+          output-file: security-reports/grype-image-report.json
+          severity-cutoff: high
+          fail-build: false
+          only-fixed: false
+          by-cve: true
+      - name: Record Trivy version and database metadata
+        run: trivy --cache-dir "$GITHUB_WORKSPACE/.cache/trivy" --version > security-reports/trivy-version.txt
+      - name: Compare baseline and deliberately vulnerable image
+        run: |
+          python3 scripts/security-summary.py security-reports > security-reports/comparison.json
+          cat security-reports/comparison.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload Trivy and Grype JSON reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: security-reports-${{ steps.image.outputs.short_sha }}
+          path: security-reports/
+          if-no-files-found: error
+          retention-days: 30

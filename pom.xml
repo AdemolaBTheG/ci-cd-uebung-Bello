@@ -37,6 +37,20 @@
       <scope>test</scope>
     </dependency>
   </dependencies>
+  <!-- UE04: deliberately vulnerable teaching image; no exploit is executed. -->
+  <profiles>
+    <profile><id>baseline</id></profile>
+    <profile>
+      <id>vulnerable-demo</id>
+      <dependencies>
+        <dependency>
+          <groupId>org.apache.logging.log4j</groupId>
+          <artifactId>log4j-core</artifactId>
+          <version>2.14.1</version>
+        </dependency>
+      </dependencies>
+    </profile>
+  </profiles>
   <build>
     <plugins>
       <!-- JUnit 5/Surefire -->
